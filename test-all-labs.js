@@ -1,6 +1,9 @@
 import { execSync } from 'node:child_process';
 
 const labs = [
+  { name: 'ЛР 11: Установка и настройка Node.js и NPM', cmd: 'npm run test:lr11' },
+  { name: 'ЛР 12: Цикл событий, таймеры и EventEmitter', cmd: 'npm run test:lr12' },
+  { name: 'ЛР 13: Колбэки, промисы и производительность', cmd: 'npm run test:lr13' },
   { name: 'ЛР 14: Работа с файловой системой Node.js', cmd: 'npm run test:lr14' },
   { name: 'ЛР 15: Сервер и REST API на Koa.js', cmd: 'npm run test:lr15' },
   { name: 'ЛР 16: Сервер и REST API на Express.js', cmd: 'npm run test:lr16' },
@@ -15,7 +18,7 @@ const labs = [
 ];
 
 console.log('================================================================');
-console.log('   ИТОГОВОЕ ТЕСТИРОВАНИЕ ВСЕХ ЛАБОРАТОРНЫХ РАБОТ (ЛР 14-24)');
+console.log('   ИТОГОВОЕ ТЕСТИРОВАНИЕ ВСЕХ ЛАБОРАТОРНЫХ РАБОТ (ЛР 11-24)');
 console.log('   Студент: Куксов Александр Денисович');
 console.log('   Группа:  477 | Вариант: 13');
 console.log('================================================================\n');
