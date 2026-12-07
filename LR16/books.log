@@ -47,3 +47,10 @@
 [2026-12-07 22:10:58] GET /api/books/stats 200 - 1ms
 [2026-12-07 22:10:58] GET /error 500 - 0ms
 [2026-12-07 22:10:58] POST /auth/login 200 - 3ms
+[2026-12-07 22:15:03] GET / 200 - 21ms
+[2026-12-07 22:15:03] GET /about 200 - 1ms
+[2026-12-07 22:15:03] POST /api/books 201 - 1ms
+[2026-12-07 22:15:04] GET /api/books?author=%D0%9A%D1%83%D0%BA%D1%81%D0%BE%D0%B2 200 - 1ms
+[2026-12-07 22:15:04] GET /api/books/stats 200 - 0ms
+[2026-12-07 22:15:04] GET /error 500 - 1ms
+[2026-12-07 22:15:04] POST /auth/login 200 - 2ms

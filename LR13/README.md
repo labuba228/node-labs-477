@@ -18,3 +18,20 @@ npm run callbacks
 npm run promises
 npm run benchmark
 ```
+
+## Скриншоты поэтапного выполнения
+
+### Шаг 1: callbacks
+![Шаг 1](screenshots/step_01_callbacks.png)
+
+### Шаг 2: promises
+![Шаг 2](screenshots/step_02_promises.png)
+
+### Шаг 3: hybrid module
+![Шаг 3](screenshots/step_03_hybrid_module.png)
+
+### Шаг 4: benchmark
+![Шаг 4](screenshots/step_04_benchmark.png)
+
+### Шаг 5: test all
+![Шаг 5](screenshots/step_05_test_all.png)

@@ -18,3 +18,20 @@ npm start
 npm run demo
 npm run tracker
 ```
+
+## Скриншоты поэтапного выполнения
+
+### Шаг 1: server and orders
+![Шаг 1](screenshots/step_01_server_and_orders.png)
+
+### Шаг 2: logs txt
+![Шаг 2](screenshots/step_02_logs_txt.png)
+
+### Шаг 3: event loop demo
+![Шаг 3](screenshots/step_03_event_loop_demo.png)
+
+### Шаг 4: user tracker
+![Шаг 4](screenshots/step_04_user_tracker.png)
+
+### Шаг 5: test all
+![Шаг 5](screenshots/step_05_test_all.png)
