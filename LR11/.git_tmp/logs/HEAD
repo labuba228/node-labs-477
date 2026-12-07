@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 645656eaee062450ef3bbc301ce290d8a4337388 Student <student@bbmo.edu> 1796681374 +0300	commit (initial): Initial commit: Hello World app
+645656eaee062450ef3bbc301ce290d8a4337388 645656eaee062450ef3bbc301ce290d8a4337388 Student <student@bbmo.edu> 1796681374 +0300	checkout: moving from main to feature/student-info
+645656eaee062450ef3bbc301ce290d8a4337388 edae587ec62ff9de6c8c2a7dcc8dbfd2ab15fcf6 Student <student@bbmo.edu> 1796681385 +0300	commit: Added student info and Pi calculation

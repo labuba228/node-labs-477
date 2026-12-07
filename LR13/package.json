@@ -1,0 +1,14 @@
+{
+  "name": "lr13-callbacks-promises",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №13: Исследование методов создания колбэков и промисов. Студент: Куксов Александр Денисович, группа 477, вариант 13",
+  "main": "fileOperations.js",
+  "scripts": {
+    "callbacks": "node test-callbacks.js",
+    "promises": "node test-promises.js",
+    "benchmark": "node benchmark.js",
+    "test": "node test-all.js"
+  },
+  "author": "Куксов Александр Денисович",
+  "license": "ISC"
+}

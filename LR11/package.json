@@ -1,0 +1,12 @@
+{
+  "name": "lr11-node-setup",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №11: Установка и настройка Node.js и NPM. Студент: Куксов Александр Денисович, группа 477, вариант 13",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-all.js"
+  },
+  "author": "Куксов Александр Денисович",
+  "license": "ISC"
+}
